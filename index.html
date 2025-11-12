@@ -1,0 +1,1179 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Yet & Nita</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="Free HTML Templates" name="keywords">
+    <meta content="Free HTML Templates" name="description">
+
+    <!-- Favicon -->
+    <link href="img/favicon.ico" rel="icon">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@400;600&display=swap" rel="stylesheet"> 
+
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+    <link href="lib/lightbox/css/lightbox.min.css" rel="stylesheet">
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+    <!-- <link href="css/style1.css" rel="stylesheet"> -->
+     <link rel="shorcut icon" type="x-icon" href="imgs/Logo.png" style="height: 1000px;width: 1000px;">
+</head>
+
+<style>
+/* ---- Image Responsive Styling ---- */
+.image-container {
+  display: inline-block;
+  overflow: hidden;
+  border-radius: 15px;
+  max-width: 85%;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.image-container img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  border: 5px solid #fff;
+  box-shadow: 0 4px 20px rgba(255, 182, 193, 0.3);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+/* Hover effect */
+.image-container:hover img {
+  transform: scale(1.05);
+  box-shadow: 0 8px 25px rgba(255, 182, 193, 0.6);
+}
+
+/* Text background soft color */
+.bg-secondary {
+  background: rgba(255, 240, 245, 0.7) !important;
+  backdrop-filter: blur(5px);
+}
+
+/* Button rounded */
+.btn-square {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+}
+
+.btn-square:hover {
+  background-color: #ffb6c1;
+  color: white;
+  box-shadow: 0 0 10px #ffb6c1;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .image-container {
+    max-width: 90%;
+    margin-bottom: 20px;
+  }
+}
+/**/
+
+.video-frame {
+  position: relative;
+  display: inline-block;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 0 15px rgba(255, 105, 180, 0.25);
+  max-width: 420px; /* កំណត់ទំហំអតិបរមា */
+  width: 85%; /* ទំហំល្មមសម្រាប់ទូរស័ព្ទ និងកុំព្យូទ័រ */
+}
+
+.custom-video {
+  width: 100%;
+  height: auto;
+  border-radius: 20px;
+  display: block;
+}
+
+/* glow effect ជុំវិញវីដេអូ */
+.video-glow {
+  position: absolute;
+  top: -2px;
+  left: -2px;
+  right: -2px;
+  bottom: -2px;
+  border-radius: 20px;
+  background: linear-gradient(45deg, #ff3cac, #784ba0, #2b86c5);
+  filter: blur(20px);
+  z-index: -1;
+  animation: glowMove 6s linear infinite;
+}
+
+@keyframes glowMove {
+  0% { filter: blur(18px) hue-rotate(0deg); }
+  50% { filter: blur(25px) hue-rotate(180deg); }
+  100% { filter: blur(18px) hue-rotate(360deg); }
+}
+
+/* Responsive ទំហំល្អសម្រាប់អេក្រង់តូច */
+@media (max-width: 768px) {
+  .video-frame {
+    width: 90%;
+    max-width: 360px;
+  }
+}
+
+
+/**/
+#loveBoxSection {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(180deg, #fff5f8, #ffeaf2);
+  border-radius: 20px;
+  box-shadow: 0 0 25px rgba(255, 182, 193, 0.5);
+}
+
+#loveContainer {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+
+.heart, .flower {
+  position: absolute;
+  font-size: 24px;
+  opacity: 0.9;
+  animation: floatUp 3s ease-in-out forwards;
+}
+
+#loveText {
+  position: absolute;
+  left: 50%;
+  top: 40%;
+  transform: translate(-50%, -50%);
+  font-size: 2.8rem;
+  font-weight: bold;
+  color: #ff7fa8;
+  text-shadow: 0 0 15px #ffc0cb;
+  opacity: 0;
+  animation: none;
+}
+
+/* Floating animation */
+@keyframes floatUp {
+  0% {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-180px) scale(0.6);
+    opacity: 0;
+  }
+}
+
+/* Text animation */
+@keyframes loveTextAnim {
+  0% { opacity: 0; transform: translate(-50%, -50%) scale(0.7); }
+  50% { opacity: 1; transform: translate(-50%, -55%) scale(1); }
+  100% { opacity: 0; transform: translate(-50%, -60%) scale(1.2); }
+}
+
+/* Button styles */
+#loveBtn {
+  background: linear-gradient(45deg, #ff7fa8, #ffb6c1);
+  border: none;
+  border-radius: 50px;
+  box-shadow: 0 0 15px #ffb6c1;
+  transition: all 0.3s ease;
+}
+#loveBtn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px #ff99b9;
+}
+
+#noBtn {
+  background: linear-gradient(45deg, #aaa, #ccc);
+  border: none;
+  border-radius: 50px;
+  transition: all 0.3s ease;
+}
+#noBtn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px #999;
+}
+
+/**/
+/* Loader full screen */
+#loveLoader {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: radial-gradient(circle at center, #ffeef4, #ffd6e5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  z-index: 9999;
+  overflow: hidden;
+  animation: fadeOut 1s ease-in-out 4s forwards;
+}
+
+/* Text style */
+#loveLoader h1 {
+  font-family: "Dancing Script", cursive;
+  font-size: 4rem;
+  color: #ff6fa8;
+  text-shadow: 0 0 20px #ffc0cb, 0 0 40px #ff7fa8;
+  animation: pulse 1.5s infinite;
+}
+
+/* Floating hearts & flowers */
+.icon {
+  position: absolute;
+  opacity: 0.8;
+  animation: floatUp 3s ease-in-out forwards;
+}
+
+/* Keyframes */
+@keyframes floatUp {
+  0% { transform: translateY(0) scale(1); opacity: 1; }
+  100% { transform: translateY(-200px) scale(0.6); opacity: 0; }
+}
+
+@keyframes pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.08); }
+}
+
+@keyframes fadeOut {
+  to { opacity: 0; visibility: hidden; }
+}
+
+/* Snowflake style */
+.snowflake {
+  position: fixed;
+  top: -10px;
+  user-select: none;
+  z-index: 9999;
+  pointer-events: none;
+  opacity: 0.8;
+  text-shadow: 0 0 5px rgba(255,255,255,0.8);
+  animation: fall linear infinite;
+}
+
+/* Fall animation */
+@keyframes fall {
+  0% { transform: translateY(0) translateX(0) rotate(0deg); opacity: 0.8; }
+  100% { transform: translateY(110vh) translateX(50px) rotate(360deg); opacity: 0.3; }
+}
+
+/*Change Collor*/
+.color-switcher {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.color-btn {
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+  border: 2px solid #fff;
+  cursor: pointer;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.color-btn:hover {
+  transform: scale(1.2);
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.6);
+}
+
+
+
+</style>
+
+
+<body data-spy="scroll" data-target=".navbar" data-offset="51">
+    <!-- Navbar Start -->
+    <nav class="navbar fixed-top shadow-sm navbar-expand-lg bg-dark navbar-dark py-3 py-lg-0 px-lg-5">
+        <a href="index.html" class="navbar-brand d-block d-lg-none">
+            <h1 class="font-secondary text-white mb-n2">Yet <span class="text-primary">&</span> Nita</h1>
+        </a>
+        <button type="button" class="navbar-toggler" data-toggle="collapse" data-target="#navbarCollapse">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-between" id="navbarCollapse">
+            <div class="navbar-nav ml-auto py-0">
+                <a href="#home" class="nav-item nav-link active">Home</a>
+                <a href="#about" class="nav-item nav-link">About</a>
+                <a href="#story" class="nav-item nav-link">Story</a>
+                <a href="#gallery" class="nav-item nav-link">Gallery</a>
+            </div>
+            <a href="index.html" class="navbar-brand mx-5 d-none d-lg-block">
+                <h1 class="font-secondary text-white mb-n2">Yet <span class="text-primary">&</span> Nita</h1>
+            </a>
+            <div class="navbar-nav mr-auto py-0">
+                <a href="#event" class="nav-item nav-link">Video</a>
+                <a href="#family" class="nav-item nav-link">Family</a>
+                <a href="#rsvp" class="nav-item nav-link">Gift</a>
+                <a href="#contact" class="nav-item nav-link">Contact</a>
+                <!-- Add this inside your Navbar -->
+            <div class="color-switcher ml-3 d-flex align-items-center">
+              <button class="color-btn" style="background-color: #f8a0ef;" data-color="#f8a0ef"></button> <!-- Pink Coral -->
+              <button class="color-btn" style="background-color: #aee8f4;" data-color="#aee8f4"></button> <!-- Royal Purple -->
+              <button class="color-btn" style="background-color: #00C9A7;" data-color="#00C9A7"></button> <!-- Aqua Green -->
+              <button class="color-btn" style="background-color: #f6a3a3;" data-color="#f6a3a3"></button> <!-- Soft Orange -->
+              <button class="color-btn" style="background-color: #BE8DC9;" data-color="#BE8DC9"></button> <!-- Violet Blue -->
+              <button class="color-btn" style="background-color: #fff0f5;" data-color="#fff0f5"></button> <!-- Sky Blue -->
+            </div>
+            </div>
+        </div>
+    </nav>
+    <!-- Navbar End -->
+
+
+    <!-- Carousel Start -->
+<div class="container-fluid p-0 mb-5 pb-5" id="home">
+    <div id="header-carousel" class="carousel slide carousel-fade" data-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item position-relative active" style="height: 100vh; min-height: 400px;">
+                <img class="position-absolute w-100 h-100" src="imgs/pic4.jpg" style="object-fit: cover;">
+                <div class="carousel-caption d-flex flex-column align-items-center justify-content-center">
+                    <div class="p-3" style="max-width: 900px;">
+                        <h1 class="display-1 font-secondary text-white mt-n3 mb-md-4">Yet & Nita</h1>
+                        <div class="d-inline-block border-top border-bottom border-light py-3 px-4">
+                            <h3 class="text-uppercase font-weight-normal text-white m-0" style="letter-spacing: 2px;">Real love needs no reason</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="carousel-item position-relative" style="height: 100vh; min-height: 400px;">
+                <img class="position-absolute w-100 h-100" src="imgs/pic5.jpg" style="object-fit: cover;">
+                <div class="carousel-caption d-flex flex-column align-items-center justify-content-center">
+                    <div class="p-3" style="max-width: 900px;">
+                        <h1 class="display-1 font-secondary text-white mt-n3 mb-md-4">Yet & Nita</h1>
+                        <div class="d-inline-block border-top border-bottom border-light py-3 px-4">
+                            <h3 class="text-uppercase font-weight-normal text-white m-0" style="letter-spacing: 2px;">Love begins with understanding</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="carousel-item position-relative" style="height: 100vh; min-height: 400px;">
+                <img class="position-absolute w-100 h-100" src="imgs/pic9.jpg" style="object-fit: cover;">
+                <div class="carousel-caption d-flex flex-column align-items-center justify-content-center">
+                    <div class="p-3" style="max-width: 900px;">
+                        <h1 class="display-1 font-secondary text-white mt-n3 mb-md-4">Yet & Nita</h1>
+                        <div class="d-inline-block border-top border-bottom border-light py-3 px-4">
+                            <h3 class="text-uppercase font-weight-normal text-white m-0" style="letter-spacing: 2px;">We're getting married</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <a class="carousel-control-prev justify-content-start" href="#header-carousel" data-slide="prev">
+            <div class="btn btn-primary px-0" style="width: 68px; height: 68px;">
+                <span class="carousel-control-prev-icon mt-3"></span>
+            </div>
+        </a>
+        <a class="carousel-control-next justify-content-end" href="#header-carousel" data-slide="next">
+            <div class="btn btn-primary px-0" style="width: 68px; height: 68px;">
+                <span class="carousel-control-next-icon mt-3"></span>
+            </div>
+        </a>
+
+        <!-- Snowflakes Container -->
+        <div id="snowContainer"></div>
+
+    </div>
+</div>
+<!-- Carousel End -->
+
+    <!-- 💕 Love Loader Start -->
+<div id="loveLoader">
+  <div class="love-content">
+    <h1>I LOVE YOU💖</h1>
+    <div id="floatingIcons"></div>
+  </div>
+</div>
+
+
+    <!-- Video Modal Start -->
+    <div class="modal fade" id="videoModal" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-body">
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>        
+                    <!-- 16:9 aspect ratio -->
+                    <div class="embed-responsive embed-responsive-16by9">
+                        <iframe class="embed-responsive-item" src="" id="video"  allowscriptaccess="always" allow="autoplay"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Video Modal End -->
+
+
+    <!-- About Start -->
+<div class="container-fluid py-5" id="about">
+  <div class="container py-5">
+    <div class="section-title position-relative text-center">
+      <h6 class="text-uppercase text-primary mb-3" style="letter-spacing: 3px;">About</h6>
+      <h1 class="font-secondary display-4">Boyfriend & Girlfriend</h1>
+      <i class="far fa-heart text-dark"></i>
+    </div>
+
+    <!-- Groom Section -->
+    <div class="row align-items-center mb-5">
+      <div class="col-md-6 text-center text-md-right mb-4 mb-md-0">
+        <div class="h-100 d-flex flex-column justify-content-center bg-secondary p-4 rounded shadow-sm">
+          <h3 class="mb-3">Boyfriend</h3>
+          <p class="text-muted">
+            Lorem elitr magna stet rebum dolores sed. Est stet labore est lorem lorem at amet sea,
+            eos tempor rebum, labore amet ipsum sea lorem, stet rebum eirmod amet.
+          </p>
+          <h3 class="font-secondary font-weight-normal text-muted mb-3">
+            <i class="fa fa-male text-primary pr-3"></i>Kry Yet
+          </h3>
+          <div>
+            <!-- <a class="btn btn-outline-primary btn-square mr-1" href="#"><i class="fab fa-twitter"></i></a> -->
+            <a class="btn btn-outline-primary btn-square mr-1" href="#"><i class="fab fa-facebook-f"></i></a>
+            <a class="btn btn-outline-primary btn-square mr-1" href="https://t.me/Yet99999"><i class="fab fa-telegram-plane"></i></a>
+            <a class="btn btn-outline-primary btn-square mr-1" href="#"><i class="fab fa-linkedin-in"></i></a>
+            <a class="btn btn-outline-primary btn-square" href="#"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 text-center">
+        <div class="image-container">
+          <img src="imgs/pic6.jpg" class="img-fluid rounded shadow groom-img" alt="Groom">
+        </div>
+      </div>
+    </div>
+
+    <!-- Bride Section -->
+    <div class="row align-items-center flex-md-row-reverse">
+      <div class="col-md-6 text-center text-md-left mb-4 mb-md-0">
+        <div class="h-100 d-flex flex-column justify-content-center bg-secondary p-4 rounded shadow-sm">
+          <h3 class="mb-3">Girlfriend</h3>
+          <p class="text-muted">
+            Lorem elitr magna stet rebum dolores sed. Est stet labore est lorem lorem at amet sea,
+            eos tempor rebum, labore amet ipsum sea lorem, stet rebum eirmod amet.
+          </p>
+          <h3 class="font-secondary font-weight-normal text-muted mb-3">
+            <i class="fa fa-female text-primary pr-3"></i>Yean Sodanita
+          </h3>
+          <div>
+            <a class="btn btn-outline-primary btn-square mr-1" href="#"><i class="fab fa-facebook-f"></i></a>
+            <a class="btn btn-outline-primary btn-square mr-1" href="https://t.me/shishi_253"><i class="fab fa-telegram-plane"></i></a>
+            <a class="btn btn-outline-primary btn-square mr-1" href="#"><i class="fab fa-linkedin-in"></i></a>
+            <a class="btn btn-outline-primary btn-square mr-1" href="#"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 text-center">
+        <div class="image-container">
+          <img src="imgs/pic7.jpg" class="img-fluid rounded shadow bride-img" alt="Bride">
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- About End -->
+
+
+    <!-- Story Start -->
+    <div class="container-fluid py-5" id="story">
+        <div class="container pt-5 pb-3">
+            <div class="section-title position-relative text-center">
+                <h6 class="text-uppercase text-primary mb-3" style="letter-spacing: 3px;">Story</h6>
+                <h1 class="font-secondary display-4">Our Love Story</h1>
+                <i class="far fa-heart text-dark"></i>
+            </div>
+            <div class="container timeline position-relative p-0">
+                <div class="row">
+                    <div class="col-md-6 text-center text-md-right">
+                        <img class="img-fluid mr-md-3" src="img/story-1.jpg" alt="">
+                    </div>
+                    <div class="col-md-6 text-center text-md-left">
+                        <div class="h-100 d-flex flex-column justify-content-center bg-secondary p-4 ml-md-3">
+                            <h4 class="mb-2">First Meet</h4>
+                            <p class="text-uppercase mb-2">01 Jan 2050</p>
+                            <p class="m-0">Lorem elitr magna stet rebum dolores sed. Est stet labore est lorem lorem at amet sea, eos tempor rebum, labore amet ipsum sea lorem, stet rebum eirmod amet. Kasd clita kasd stet amet est dolor elitr.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-md-6 text-center text-md-right">
+                        <div class="h-100 d-flex flex-column justify-content-center bg-secondary p-4 mr-md-3">
+                            <h4 class="mb-2">First Date</h4>
+                            <p class="text-uppercase mb-2">01 Jan 2050</p>
+                            <p class="m-0">Lorem elitr magna stet rebum dolores sed. Est stet labore est lorem lorem at amet sea, eos tempor rebum, labore amet ipsum sea lorem, stet rebum eirmod amet. Kasd clita kasd stet amet est dolor elitr.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 text-center text-md-left">
+                        <img class="img-fluid ml-md-3" src="img/story-2.jpg" alt="">
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-md-6 text-center text-md-right">
+                        <img class="img-fluid mr-md-3" src="img/story-3.jpg" alt="">
+                    </div>
+                    <div class="col-md-6 text-center text-md-left">
+                        <div class="h-100 d-flex flex-column justify-content-center bg-secondary p-4 ml-md-3">
+                            <h4 class="mb-2">Proposal</h4>
+                            <p class="text-uppercase mb-2">01 Jan 2050</p>
+                            <p class="m-0">Lorem elitr magna stet rebum dolores sed. Est stet labore est lorem lorem at amet sea, eos tempor rebum, labore amet ipsum sea lorem, stet rebum eirmod amet. Kasd clita kasd stet amet est dolor elitr.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-md-6 text-center text-md-right">
+                        <div class="h-100 d-flex flex-column justify-content-center bg-secondary p-4 mr-md-3">
+                            <h4 class="mb-2">Enagagement</h4>
+                            <p class="text-uppercase mb-2">01 Jan 2050</p>
+                            <p class="m-0">Lorem elitr magna stet rebum dolores sed. Est stet labore est lorem lorem at amet sea, eos tempor rebum, labore amet ipsum sea lorem, stet rebum eirmod amet. Kasd clita kasd stet amet est dolor elitr.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 text-center text-md-left">
+                        <img class="img-fluid ml-md-3" src="img/story-4.jpg" alt="">
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-md-6 text-center text-md-right">
+                        <img class="img-fluid mr-md-3" src="img/story-3.jpg" alt="">
+                    </div>
+                    <div class="col-md-6 text-center text-md-left">
+                        <div class="h-100 d-flex flex-column justify-content-center bg-secondary p-4 ml-md-3">
+                            <h4 class="mb-2">Proposal</h4>
+                            <p class="text-uppercase mb-2">01 Jan 2050</p>
+                            <p class="m-0">Lorem elitr magna stet rebum dolores sed. Est stet labore est lorem lorem at amet sea, eos tempor rebum, labore amet ipsum sea lorem, stet rebum eirmod amet. Kasd clita kasd stet amet est dolor elitr.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-md-6 text-center text-md-right">
+                        <div class="h-100 d-flex flex-column justify-content-center bg-secondary p-4 mr-md-3">
+                            <h4 class="mb-2">Enagagement</h4>
+                            <p class="text-uppercase mb-2">01 Jan 2050</p>
+                            <p class="m-0">Lorem elitr magna stet rebum dolores sed. Est stet labore est lorem lorem at amet sea, eos tempor rebum, labore amet ipsum sea lorem, stet rebum eirmod amet. Kasd clita kasd stet amet est dolor elitr.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 text-center text-md-left">
+                        <img class="img-fluid ml-md-3" src="img/story-4.jpg" alt="">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Story End -->
+
+
+    <!-- Gallery Start -->
+    <div class="container-fluid bg-gallery" id="gallery" style="padding: 120px 0; margin: 90px 0;">
+        <div class="section-title position-relative text-center" style="margin-bottom: 120px;">
+            <h6 class="text-uppercase text-primary mb-3" style="letter-spacing: 3px;">Gallery</h6>
+            <h1 class="font-secondary display-4 text-white">Our Photo Gallery</h1>
+            <i class="far fa-heart text-white"></i>
+        </div>
+        <div class="owl-carousel gallery-carousel">
+            <div class="gallery-item">
+                <img class="img-fluid w-100" src="img/gallery-1.jpg" alt="">
+                <a href="img/gallery-1.jpg" data-lightbox="gallery">
+                    <i class="fa fa-2x fa-plus text-white"></i>
+                </a>
+            </div>
+            <div class="gallery-item">
+                <img class="img-fluid w-100" src="img/gallery-2.jpg" alt="">
+                <a href="img/gallery-2.jpg" data-lightbox="gallery">
+                    <i class="fa fa-2x fa-plus text-white"></i>
+                </a>
+            </div>
+            <div class="gallery-item">
+                <img class="img-fluid w-100" src="img/gallery-3.jpg" alt="">
+                <a href="img/gallery-3.jpg" data-lightbox="gallery">
+                    <i class="fa fa-2x fa-plus text-white"></i>
+                </a>
+            </div>
+            <div class="gallery-item">
+                <img class="img-fluid w-100" src="img/gallery-4.jpg" alt="">
+                <a href="img/gallery-4.jpg" data-lightbox="gallery">
+                    <i class="fa fa-2x fa-plus text-white"></i>
+                </a>
+            </div>
+            <div class="gallery-item">
+                <img class="img-fluid w-100" src="img/gallery-5.jpg" alt="">
+                <a href="img/gallery-5.jpg" data-lightbox="gallery">
+                    <i class="fa fa-2x fa-plus text-white"></i>
+                </a>
+            </div>
+            <div class="gallery-item">
+                <img class="img-fluid w-100" src="img/gallery-6.jpg" alt="">
+                <a href="img/gallery-6.jpg" data-lightbox="gallery">
+                    <i class="fa fa-2x fa-plus text-white"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+    <!-- Gallery End -->
+
+
+    <!-- Event Start -->
+<div class="container-fluid py-5" id="event">
+  <div class="container py-5">
+    <div class="section-title position-relative text-center">
+      <h6 class="text-uppercase text-primary mb-3" style="letter-spacing: 3px;">Video</h6>
+      <h1 class="font-secondary display-4">Memory Video</h1>
+      <i class="far fa-heart text-dark"></i>
+    </div>
+
+    <div class="row justify-content-center">
+      <div class="col-md-6 text-center">
+        <h5 class="font-weight-normal text-muted mb-3 pb-3">
+          Join us as we celebrate our love with family and friends in this unforgettable moment of joy and togetherness.
+        </h5>
+      </div>
+    </div>
+
+    <div class="row justify-content-center">
+      <!-- 🎞 Video 1 -->
+      <div class="col-md-5 text-center mb-5">
+        <div class="video-frame mb-4 mx-auto">
+          <video class="custom-video" controls poster="img/thumbnail-1.jpg">
+            <source src="imgs/IMG_5167.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+          <div class="video-glow"></div>
+        </div>
+        <h4 class="mb-3">The Reception</h4>
+        <p class="mb-2">123 Street, New York, USA</p>
+        <p class="mb-0">12:00PM - 13:00PM</p>
+      </div>
+
+      <!-- 🎞 Video 1 -->
+      <div class="col-md-5 text-center mb-5">
+        <div class="video-frame mb-4 mx-auto">
+          <video class="custom-video" controls poster="img/thumbnail-1.jpg">
+            <source src="imgs/IMG_5167.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+          <div class="video-glow"></div>
+        </div>
+        <h4 class="mb-3">The Reception</h4>
+        <p class="mb-2">123 Street, New York, USA</p>
+        <p class="mb-0">12:00PM - 13:00PM</p>
+      </div>
+
+      <!-- 🎞 Video ៣ -->
+      <div class="col-md-5 text-center mb-5">
+        <div class="video-frame mb-4 mx-auto">
+          <video class="custom-video" controls poster="img/thumbnail-1.jpg">
+            <source src="imgs/video_2025-11-07_23-09-09.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+          <div class="video-glow"></div>
+        </div>
+        <h4 class="mb-3">The Reception</h4>
+        <p class="mb-2">123 Street, New York, USA</p>
+        <p class="mb-0">12:00PM - 13:00PM</p>
+      </div>
+
+      <!-- 🎞 Video 1 -->
+      <div class="col-md-5 text-center mb-5">
+        <div class="video-frame mb-4 mx-auto">
+          <video class="custom-video" controls poster="img/thumbnail-1.jpg">
+            <source src="imgs/video_2025-11-07_23-11-12.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+          <div class="video-glow"></div>
+        </div>
+        <h4 class="mb-3">The Reception</h4>
+        <p class="mb-2">123 Street, New York, USA</p>
+        <p class="mb-0">12:00PM - 13:00PM</p>
+      </div>
+
+
+      <!-- 🎞 Video 1 -->
+      <div class="col-md-5 text-center mb-5">
+        <div class="video-frame mb-4 mx-auto">
+          <video class="custom-video" controls poster="img/thumbnail-1.jpg">
+            <source src="imgs/Video01.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+          <div class="video-glow"></div>
+        </div>
+        <h4 class="mb-3">The Reception</h4>
+        <p class="mb-2">123 Street, New York, USA</p>
+        <p class="mb-0">12:00PM - 13:00PM</p>
+      </div>
+
+      <!-- 🎞 Video 2 -->
+      <div class="col-md-5 text-center">
+        <div class="video-frame mb-4 mx-auto">
+          <video class="custom-video" controls poster="img/thumbnail-2.jpg">
+            <source src="imgs/IMG_5171.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+          <div class="video-glow"></div>
+        </div>
+        <h4 class="mb-3">Wedding Party</h4>
+        <p class="mb-2">123 Street, New York, USA</p>
+        <p class="mb-0">18:00PM - 21:00PM</p>
+      </div>
+
+      <!-- 🎞 Video 2 -->
+      <div class="col-md-5 text-center">
+        <div class="video-frame mb-4 mx-auto">
+          <video class="custom-video" controls poster="img/thumbnail-2.jpg">
+            <source src="imgs/video_2025-11-09_17-24-53.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+          <div class="video-glow"></div>
+        </div>
+        <h4 class="mb-3">Wedding Party</h4>
+        <p class="mb-2">123 Street, New York, USA</p>
+        <p class="mb-0">18:00PM - 21:00PM</p>
+      </div>
+
+     <div class="col-md-5 text-center">
+        <div class="video-frame mb-4 mx-auto">
+          <video class="custom-video" controls poster="img/thumbnail-2.jpg">
+            <source src="imgs/video_2025-11-09_17-24-08.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+          <div class="video-glow"></div>
+        </div>
+        <h4 class="mb-3">Wedding Party</h4>
+        <p class="mb-2">123 Street, New York, USA</p>
+        <p class="mb-0">18:00PM - 21:00PM</p>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Event End -->
+
+
+    <!-- Gallery Start -->
+    <div class="" id="gallery" style="padding: 12px 0; margin: 9px 0;">
+        <div class="section-title position-relative text-center" style="margin-bottom: 120px;">
+            <h6 class="text-uppercase text-primary mb-3" style="letter-spacing: 3px;">Gallery</h6>
+            <h1 class="font-secondary display-4 text-black">Our Photo Gallery</h1>
+            <i class="far fa-heart text-white"></i>
+        </div>
+        <div class="owl-carousel gallery-carousel">
+            <div class="gallery-item">
+                <img class="img-fluid w-100" src="img/gallery-1.jpg" alt="">
+                <a href="img/gallery-1.jpg" data-lightbox="gallery">
+                    <i class="fa fa-2x fa-plus text-white"></i>
+                </a>
+            </div>
+            <div class="gallery-item">
+                <img class="img-fluid w-100" src="img/gallery-2.jpg" alt="">
+                <a href="img/gallery-2.jpg" data-lightbox="gallery">
+                    <i class="fa fa-2x fa-plus text-white"></i>
+                </a>
+            </div>
+            <div class="gallery-item">
+                <img class="img-fluid w-100" src="img/gallery-3.jpg" alt="">
+                <a href="img/gallery-3.jpg" data-lightbox="gallery">
+                    <i class="fa fa-2x fa-plus text-white"></i>
+                </a>
+            </div>
+            <div class="gallery-item">
+                <img class="img-fluid w-100" src="img/gallery-4.jpg" alt="">
+                <a href="img/gallery-4.jpg" data-lightbox="gallery">
+                    <i class="fa fa-2x fa-plus text-white"></i>
+                </a>
+            </div>
+            <div class="gallery-item">
+                <img class="img-fluid w-100" src="img/gallery-5.jpg" alt="">
+                <a href="img/gallery-5.jpg" data-lightbox="gallery">
+                    <i class="fa fa-2x fa-plus text-white"></i>
+                </a>
+            </div>
+            <div class="gallery-item">
+                <img class="img-fluid w-100" src="img/gallery-6.jpg" alt="">
+                <a href="img/gallery-6.jpg" data-lightbox="gallery">
+                    <i class="fa fa-2x fa-plus text-white"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+    <!-- Gallery End -->
+
+    <!-- 💞 Love Story Section -->
+  <!-- <div class="story-slider">
+    <div class="story-slide active">
+      <img src="imgs/pic2.jpg" class="story-img" alt="Love Story 1">
+      <div class="floating-hearts"></div>
+      <div class="floating-flowers"></div>
+    </div>
+    <div class="story-slide">
+      <img src="https://picsum.photos/id/1025/800/500" class="story-img" alt="Love Story 2">
+      <div class="floating-hearts"></div>
+      <div class="floating-flowers"></div>
+    </div>
+    <div class="story-slide">
+      <img src="https://picsum.photos/id/1035/800/500" class="story-img" alt="Love Story 3">
+      <div class="floating-hearts"></div>
+      <div class="floating-flowers"></div>
+    </div>
+    <div class="story-slide">
+      <img src="https://picsum.photos/id/1045/800/500" class="story-img" alt="Love Story 4">
+      <div class="floating-hearts"></div>
+      <div class="floating-flowers"></div>
+    </div>
+  </div> -->
+
+
+
+    <!-- Friends & Family Start -->
+    <div class="container-fluid py-5" id="family">
+        <div class="container pt-5 pb-3">
+            <div class="section-title position-relative text-center">
+                <h6 class="text-uppercase text-primary mb-3" style="letter-spacing: 3px;">Our two Families </h6>
+                <h1 class="font-secondary display-4">Groomsmen & Bridesmaid</h1>
+                <i class="far fa-heart text-dark"></i>
+            </div>
+            <div class="row">
+                <div class="col-12 text-center mb-2">
+                    <ul class="list-inline mb-4" id="portfolio-flters">
+                        <li class="btn btn-outline-primary font-weight-bold m-1 py-2 px-4" data-filter=".first">Groomsmen</li>
+                        <li class="btn btn-outline-primary font-weight-bold m-1 py-2 px-4" data-filter=".second">Bridesmaid</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="row portfolio-container">
+                <div class="col-lg-4 col-md-6 mb-4 portfolio-item first">
+                    <div class="position-relative mb-2">
+                        <img class="img-fluid w-100" src="img/groomsmen-1.jpg" alt="">
+                        <div class="bg-secondary text-center p-4">
+                            <h4 class="mb-3">Full Name</h4>
+                            <p class="text-uppercase">Best Friend</p>
+                            <div class="d-inline-block">
+                                <a class="mx-2" href="#"><i class="fab fa-telegram-plane"></i></a>
+                                <a class="mx-2" href="#"><i class="fab fa-facebook-f"></i></a>
+                                <a class="mx-2" href="#"><i class="fab fa-linkedin-in"></i></a>
+                                <a class="mx-2" href="#"><i class="fab fa-instagram"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4 portfolio-item first">
+                    <div class="position-relative mb-2">
+                        <img class="img-fluid w-100" src="img/groomsmen-1.jpg" alt="">
+                        <div class="bg-secondary text-center p-4">
+                            <h4 class="mb-3">Full Name</h4>
+                            <p class="text-uppercase">Best Friend</p>
+                            <div class="d-inline-block">
+                                <a class="mx-2" href="#"><i class="fab fa-telegram-plane"></i></a>
+                                <a class="mx-2" href="#"><i class="fab fa-facebook-f"></i></a>
+                                <a class="mx-2" href="#"><i class="fab fa-linkedin-in"></i></a>
+                                <a class="mx-2" href="#"><i class="fab fa-instagram"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4 portfolio-item first">
+                    <div class="position-relative mb-2">
+                        <img class="img-fluid w-100" src="img/groomsmen-1.jpg" alt="">
+                        <div class="bg-secondary text-center p-4">
+                            <h4 class="mb-3">Full Name</h4>
+                            <p class="text-uppercase">Best Friend</p>
+                            <div class="d-inline-block">
+                                <a class="mx-2" href="#"><i class="fab fa-telegram-plane"></i></a>
+                                <a class="mx-2" href="#"><i class="fab fa-facebook-f"></i></a>
+                                <a class="mx-2" href="#"><i class="fab fa-linkedin-in"></i></a>
+                                <a class="mx-2" href="#"><i class="fab fa-instagram"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4 portfolio-item second">
+                    <div class="position-relative mb-2">
+                        <img class="img-fluid w-100" src="img/bridesmaid-1.jpg" alt="">
+                        <div class="bg-secondary text-center p-4">
+                            <h4 class="mb-3">Full Name</h4>
+                            <p class="text-uppercase">Best Friend</p>
+                            <div class="d-inline-block">
+                                <a class="mx-2" href="#"><i class="fab fa-telegram-plane"></i></a>
+                                <a class="mx-2" href="#"><i class="fab fa-facebook-f"></i></a>
+                                <a class="mx-2" href="#"><i class="fab fa-linkedin-in"></i></a>
+                                <a class="mx-2" href="#"><i class="fab fa-instagram"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4 portfolio-item first">
+                    <div class="position-relative mb-2">
+                        <img class="img-fluid w-100" src="img/groomsmen-2.jpg" alt="">
+                        <div class="bg-secondary text-center p-4">
+                            <h4 class="mb-3">Full Name</h4>
+                            <p class="text-uppercase">Best Friend</p>
+                            <div class="d-inline-block">
+                                <a class="mx-2" href="#"><i class="fab fa-telegram-plane"></i></a>
+                                <a class="mx-2" href="#"><i class="fab fa-facebook-f"></i></a>
+                                <a class="mx-2" href="#"><i class="fab fa-linkedin-in"></i></a>
+                                <a class="mx-2" href="#"><i class="fab fa-instagram"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4 portfolio-item second">
+                    <div class="position-relative mb-2">
+                        <img class="img-fluid w-100" src="img/bridesmaid-2.jpg" alt="">
+                        <div class="bg-secondary text-center p-4">
+                            <h4 class="mb-3">Full Name</h4>
+                            <p class="text-uppercase">Best Friend</p>
+                            <div class="d-inline-block">
+                                <a class="mx-2" href="#"><i class="fab fa-telegram-plane"></i></a>
+                                <a class="mx-2" href="#"><i class="fab fa-facebook-f"></i></a>
+                                <a class="mx-2" href="#"><i class="fab fa-linkedin-in"></i></a>
+                                <a class="mx-2" href="#"><i class="fab fa-instagram"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4 portfolio-item second">
+                    <div class="position-relative mb-2">
+                        <img class="img-fluid w-100" src="img/bridesmaid-2.jpg" alt="">
+                        <div class="bg-secondary text-center p-4">
+                            <h4 class="mb-3">Full Name</h4>
+                            <p class="text-uppercase">Best Friend</p>
+                            <div class="d-inline-block">
+                                <a class="mx-2" href="#"><i class="fab fa-telegram-plane"></i></a>
+                                <a class="mx-2" href="#"><i class="fab fa-facebook-f"></i></a>
+                                <a class="mx-2" href="#"><i class="fab fa-linkedin-in"></i></a>
+                                <a class="mx-2" href="#"><i class="fab fa-instagram"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4 portfolio-item first">
+                    <div class="position-relative mb-2">
+                        <img class="img-fluid w-100" src="img/groomsmen-3.jpg" alt="">
+                        <div class="bg-secondary text-center p-4">
+                            <h4 class="mb-3">Full Name</h4>
+                            <p class="text-uppercase">Best Friend</p>
+                            <div class="d-inline-block">
+                                <a class="mx-2" href="#"><i class="fab fa-telegram-plane"></i></a>
+                                <a class="mx-2" href="#"><i class="fab fa-facebook-f"></i></a>
+                                <a class="mx-2" href="#"><i class="fab fa-linkedin-in"></i></a>
+                                <a class="mx-2" href="#"><i class="fab fa-instagram"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4 portfolio-item second">
+                    <div class="position-relative mb-2">
+                        <img class="img-fluid w-100" src="img/bridesmaid-3.jpg" alt="">
+                        <div class="bg-secondary text-center p-4">
+                            <h4 class="mb-3">Full Name</h4>
+                            <p class="text-uppercase">Best Friend</p>
+                            <div class="d-inline-block">
+                                <a class="mx-2" href="#"><i class="fab fa-telegram-plane"></i></a>
+                                <a class="mx-2" href="#"><i class="fab fa-facebook-f"></i></a>
+                                <a class="mx-2" href="#"><i class="fab fa-linkedin-in"></i></a>
+                                <a class="mx-2" href="#"><i class="fab fa-instagram"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Friends & Family End -->
+
+
+    <!-- 💝 Love Box Section -->
+    <div class="container-fluid py-5" id="rsvp">
+<div class="container text-center py-5" id="loveBoxSection" style="position: relative; min-height: 500px;" >
+  <h2 class="mb-4 text-pink-600 font-secondary">🎁 Special Love Box 🎁</h2>
+
+  <!-- Gift Box -->
+  <div id="giftBox" style="font-size: 100px; cursor: pointer;">🎁</div>
+
+  <!-- Buttons -->
+  <div class="mt-4">
+    <button id="loveBtn" class="btn btn-danger font-weight-bold px-5 py-3 mx-2">Yes 💕</button>
+    <button id="noBtn" class="btn btn-secondary font-weight-bold px-5 py-3 mx-2">NO 💔</button>
+  </div>
+
+  <!-- Floating Icons -->
+  <div id="loveContainer"></div>
+  <div id="loveText">💞 I LOVE YOU 💞</div>
+</div>
+    </div>
+<!-- 🌸 CSS Animation -->
+
+
+    <!-- Footer Start -->
+    <div class="container-fluid bg-dark text-white py-5" id="contact" style="margin-top: 90px;">
+        <div class="container text-center py-5">
+            <div class="section-title position-relative text-center">
+                <h1 class="font-secondary display-3 text-white">Thank You</h1>
+                <i class="far fa-heart text-white"></i>
+            </div>
+            <div class="d-flex justify-content-center mb-4">
+                <a class="btn btn-lg btn-outline-light btn-lg-square mr-2" href="#"><i class="fab fa-telegram-plane"></i></a>
+                <a class="btn btn-lg btn-outline-light btn-lg-square mr-2" href="#"><i class="fab fa-facebook-f"></i></a>
+                <a class="btn btn-lg btn-outline-light btn-lg-square mr-2" href="#"><i class="fab fa-linkedin-in"></i></a>
+                <a class="btn btn-lg btn-outline-light btn-lg-square" href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+            <div class="d-flex justify-content-center py-2">
+                <p class="text-white" href="#">Mr.Kry Yet</p>
+                <span class="px-3">|</span>
+                <p class="text-white" href="#">+855 968675739</p>
+            </div>
+            <p class="m-0">&copy; <a class="text-primary" href="#">Leaningcoding</a>. Create by Kry Yet <a class="text-primary" href="">Website</a>
+            </p>
+        </div>
+    </div>
+    <!-- Footer End -->
+
+
+    <!-- Scroll to Bottom -->
+    <i class="fa fa-2x fa-angle-down text-white scroll-to-bottom"></i>
+
+    <!-- Back to Top -->
+    <a href="#" class="btn btn-lg btn-outline-primary btn-lg-square back-to-top"><i class="fa fa-angle-double-up"></i></a>
+
+
+    <!-- JavaScript Libraries -->
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+    <script src="lib/isotope/isotope.pkgd.min.js"></script>
+    <script src="lib/lightbox/js/lightbox.min.js"></script>
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+   <!-- 🌹 JavaScript ផ្កាច្រើនប្រភេទ និងបេះដូង -->
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const container = document.querySelector('.falling-elementes');
+  const flowers = ["🌸","🌼","🌺","🌻","🌹","💮","💐"];
+  const hearts = ["❤","💖","💘","💝"];
+
+  // បង្កើតធាតុធ្លាក់ចុះច្រើន
+  for (let i = 0; i < 50; i++) {
+    const element = document.createElement('div');
+    const isHeart = Math.random() < 0.3; // 30% បេះដូង 70% ផ្កា
+
+    if (isHeart) {
+      element.classList.add('heart');
+      element.textContent = hearts[Math.floor(Math.random() * hearts.length)];
+    } else {
+      element.classList.add('flower');
+      element.textContent = flowers[Math.floor(Math.random() * flowers.length)];
+    }
+
+    element.style.left = Math.random() * 100 + 'vw';
+    element.style.fontSize = (Math.random() * 20 + 12) + 'px';
+    element.style.animationDuration = (Math.random() * 4 + 5) + 's';
+    element.style.animationDelay = (Math.random() * 5) + 's';
+    container.appendChild(element);
+  }
+});
+
+//**//
+function launchLoveAnimation() {
+  const loveContainer = document.getElementById("loveContainer");
+  const loveText = document.getElementById("loveText");
+
+  // បង្កើតបេះដូងនិងផ្កាច្រើន
+  for (let i = 0; i < 20; i++) {
+    const icon = document.createElement("div");
+    icon.classList.add(Math.random() > 0.5 ? "heart" : "flower");
+    icon.innerHTML = Math.random() > 0.5 ? "❤️" : "🌸";
+    icon.style.left = Math.random() * 200 - 100 + "px";
+    icon.style.top = Math.random() * 50 + "px";
+    icon.style.fontSize = Math.random() * 25 + 20 + "px";
+    loveContainer.appendChild(icon);
+    setTimeout(() => icon.remove(), 3000);
+  }
+
+  // បង្ហាញអក្សរ I LOVE YOU
+  loveText.style.animation = "loveTextAnim 3s ease forwards";
+  setTimeout(() => { loveText.style.animation = "none"; }, 3000);
+}
+
+// Event listeners
+document.getElementById("loveBtn").addEventListener("click", launchLoveAnimation);
+document.getElementById("noBtn").addEventListener("click", launchLoveAnimation);
+
+//**//
+window.addEventListener("load", () => {
+  const container = document.getElementById("floatingIcons");
+
+  // បង្កើតរូបបេះដូង និងផ្កាហោះឡើង
+  for (let i = 0; i < 25; i++) {
+    const icon = document.createElement("div");
+    icon.classList.add("icon");
+    icon.innerHTML = Math.random() > 0.5 ? "❤️" : "🌸";
+    icon.style.left = Math.random() * 100 + "vw";
+    icon.style.top = 60 + Math.random() * 40 + "%";
+    icon.style.fontSize = Math.random() * 25 + 20 + "px";
+    icon.style.animationDuration = 2 + Math.random() * 2 + "s";
+    container.appendChild(icon);
+    setTimeout(() => icon.remove(), 4000);
+  }
+
+  // បិទ loader បន្ទាប់ពី 4s
+  setTimeout(() => {
+    document.getElementById("loveLoader").style.display = "none";
+  }, 5000);
+});
+
+// Create multiple colorful snowflakes
+const snowContainer = document.getElementById("snowContainer");
+const snowCount = 60; // Number of snowflakes
+const colors = ["#ffffff","#ffb6c1","#ffc0cb","#ff69b4","#ff85a2","#ffd6e5","#ffeef4"]; // pastel colors
+
+for (let i = 0; i < snowCount; i++) {
+  const snow = document.createElement("div");
+  snow.classList.add("snowflake");
+  snow.innerHTML = "❄"; // snowflake symbol
+  snow.style.left = Math.random() * 100 + "vw"; // random horizontal position
+  snow.style.fontSize = 12 + Math.random() * 25 + "px"; // random size
+  snow.style.color = colors[Math.floor(Math.random() * colors.length)]; // random pastel color
+  snow.style.animationDuration = 5 + Math.random() * 5 + "s"; // random fall speed
+  snow.style.animationDelay = Math.random() * 5 + "s"; // random delay
+  snowContainer.appendChild(snow);
+}
+
+//*Change color*//
+ document.querySelectorAll('.color-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const color = btn.getAttribute('data-color');
+      document.body.style.backgroundColor = color;
+      localStorage.setItem('bgColor', color); // Remember color choice
+    });
+  });
+
+  // Restore the chosen background color on reload
+  window.addEventListener('load', () => {
+    const savedColor = localStorage.getItem('bgColor');
+    if (savedColor) {
+      document.body.style.backgroundColor = savedColor;
+    }
+  });
+
+</script>
+
+</body>
+
+</html>
